@@ -1,0 +1,188 @@
+/* Prevent content hiding behind fixed navbar */
+.candidate-dashboard {
+  animation: fadeIn 0.5s ease-in-out;
+  padding-bottom: 60px;
+}
+
+/* ===== Summary Cards ===== */
+.summary-card {
+  transition: all 0.25s ease;
+  cursor: pointer;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.summary-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Exam Cards ===== */
+.exam-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.exam-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Subscription Card ===== */
+.subscription-card {
+  background: linear-gradient(145deg, #f9fafc, #ffffff);
+  border-radius: 14px;
+  border: 1px solid #e9ecef;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.subscription-card .card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #343a40;
+}
+
+/* ===== Loader ===== */
+.dashboard-loader {
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Buttons ===== */
+button.btn {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+button.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* ===== Badges ===== */
+.badge {
+  border-radius: 6px;
+  padding: 5px 8px;
+  font-size: 0.75rem;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.badge.bg-success {
+  background-color: #28a745 !important;
+}
+
+.badge.bg-danger {
+  background-color: #dc3545 !important;
+}
+
+/* ===== Table Styles (Recent Attempts) ===== */
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.table thead {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.table th,
+.table td {
+  vertical-align: middle;
+  text-align: center;
+  padding: 12px;
+}
+
+.table tbody tr:hover {
+  background-color: #f8f9fa;
+  transition: background 0.2s ease;
+}
+
+.navbar {
+  background: #ffffff !important;
+  border-bottom: 1px solid #e9ecef;
+  z-index: 1000;
+}
+
+.mt-navbar {
+  margin-top: 90px; /* ensures content not hidden under fixed navbar */
+}
+
+/* Navbar brand and links */
+.navbar-brand {
+  font-size: 1.4rem;
+  letter-spacing: 0.3px;
+}
+
+.nav-link {
+  font-weight: 500;
+  margin: 0 8px;
+  color: #495057 !important;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+
+/* ===== Fade-in Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 992px) {
+  .summary-card h5 {
+    font-size: 1rem;
+  }
+
+  .exam-card h5 {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .candidate-dashboard h2 {
+    font-size: 1.4rem;
+  }
+
+  .table th,
+  .table td {
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .subscription-card {
+    padding: 1rem;
+  }
+
+  .exam-card {
+    padding: 0.8rem;
+  }
+
+  .summary-card {
+    padding: 0.8rem;
+  }
+
+  button.btn {
+    font-size: 0.85rem;
+  }
+}

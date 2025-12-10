@@ -1,0 +1,51 @@
+/* styles/Register.css */
+
+.register-container {
+  margin-top: 5rem;
+}
+
+.register-box {
+  background-color: #ffffff;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+}
+
+.register-title {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+}
+
+.register-switch {
+  margin-top: 1rem;
+  color: #555;
+}
+
+.switch-link {
+  color: #007bff !important;
+  text-decoration: none !important;
+  font-weight: 500;
+}
+
+.switch-link:hover {
+  text-decoration: underline !important;
+}
+
+@media (max-width: 768px) {
+  .register-box {
+    padding: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .register-box {
+    width: 90%;
+    padding: 1.5rem;
+  }
+
+  .register-title {
+    font-size: 1.4rem;
+  }
+}
